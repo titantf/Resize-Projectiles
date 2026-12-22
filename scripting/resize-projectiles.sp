@@ -23,7 +23,7 @@ public void OnPluginStart()
 	cvSize.AddChangeHook(OnCvarChanged);
 }
 
-public int OnCvarChanged(ConVar cvar, const char[] oldValue, const char[] newValue)
+public void OnCvarChanged(ConVar cvar, const char[] oldValue, const char[] newValue)
 {
 	g_flSize = cvSize.FloatValue;
 }
